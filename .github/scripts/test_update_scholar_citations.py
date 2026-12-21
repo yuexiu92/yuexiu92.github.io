@@ -48,6 +48,24 @@ class CitationUpdaterTests(unittest.TestCase):
         result, _ = updater.update_publications(source, papers)
         self.assertEqual(result, publication("RIS-Aided ISAC: Robust Design", 40))
 
+    def test_explicit_record_disambiguates_titles_across_badge_threshold(self):
+        source = publication("Paper").replace("), authors", '){: data-scholar="example:1"}, authors')
+        other = updater.Paper("Paper", 80, ("33",), "example:0")
+        at_limit = updater.Paper("Paper", 30, ("12",), "example:1")
+        above_limit = updater.Paper("Paper", 31, ("12",), "example:1")
+        updated, _ = updater.update_publications(source, [other, above_limit])
+        self.assertEqual(updated, source.rstrip() + updater.badge(above_limit) + "\n")
+        self.assertEqual(updater.update_publications(updated, [other, at_limit])[0], source)
+        with self.assertRaisesRegex(ValueError, "Missing or ambiguous"):
+            updater.update_publications(source, [other])
+
+    def test_conference_paper_without_separate_scholar_record(self):
+        conference = publication("Paper").replace("), authors", '){: data-scholar="none"}, authors')
+        papers = [updater.Paper("Paper", 86, ("12",), "example:0")]
+        result, matched = updater.update_publications(publication("Paper") + conference, papers)
+        self.assertEqual(matched, 1)
+        self.assertEqual(result, publication("Paper", 86) + conference)
+
     def test_missing_badged_and_ambiguous_matches_fail(self):
         with self.assertRaisesRegex(ValueError, "Missing or ambiguous"):
             updater.update_publications(publication("Missing", 31), [])

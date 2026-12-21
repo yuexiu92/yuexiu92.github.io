@@ -22,6 +22,7 @@ BADGE = re.compile(
     r"\(https://scholar\.google\.com/scholar\?[^)]+\)"
 )
 PUBLICATION = re.compile(r"^1\. `[^`]+` \[([^]]+)\]\(")
+SCHOLAR_ID = re.compile(r'\bdata-scholar="([^"]+)"')
 
 
 @dataclass(frozen=True)
@@ -146,13 +147,21 @@ def update_publications(source, papers):
         if not publication:
             lines.append(line)
             continue
+        # A conference and journal paper can share a title but have only one Scholar record.
+        identity = SCHOLAR_ID.search(line)
         old_badge = BADGE.search(line)
         existing_clusters = cluster_ids(old_badge[0].split("](")[-1][:-1]) if old_badge else ()
-        candidates = [p for p in papers if set(existing_clusters).intersection(p.clusters)]
-        if not candidates:
-            candidates = [p for p in papers if normalize(p.title) == normalize(publication[1])]
+        if identity and identity[1] == "none":
+            lines.append(BADGE.sub("", line))
+            continue
+        if identity:
+            candidates = [p for p in papers if p.identity == identity[1]]
+        else:
+            candidates = [p for p in papers if set(existing_clusters).intersection(p.clusters)]
+            if not candidates:
+                candidates = [p for p in papers if normalize(p.title) == normalize(publication[1])]
         if len(candidates) != 1:
-            if old_badge or candidates:
+            if identity or old_badge or candidates:
                 raise ValueError(f"Missing or ambiguous match for publication: {publication[1]}")
             print(f"Warning: no Scholar match; leaving publication unchanged: {publication[1]}", file=sys.stderr)
             lines.append(line)
