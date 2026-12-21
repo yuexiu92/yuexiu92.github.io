@@ -3,7 +3,7 @@
 <!-- Google Scholar citation snapshot, checked 2026-12-21. Show badges only for counts greater than 30. Update the count in both the badge alt text and its Shields.io URL. -->
 
 <details class="publication-year" markdown="1">
-<summary id="2026"><span>2026</span> <span class="publication-count" data-zh="13 篇">13 papers</span></summary>
+<summary id="2026"><span>2026</span> <span class="publication-count" data-zh="19 篇">19 papers</span></summary>
 
 1. `TWC` [Robust optimization for movable antenna-aided cell-free ISAC with time synchronization errors](https://doi.org/10.1109/TWC.2026.3652128), **Yue Xiu**, Yang Zhao, Ran Yang, et al., *IEEE Transactions on Wireless Communications*, vol. 25, pp. 10082–10097, 2026. [![Citations: 63](https://img.shields.io/badge/Citations-63-ffc107?style=flat)](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7809847396481183930)
 1. `TCOM` [Movable antenna-aided cooperative ISAC network with time synchronization error and imperfect CSI](https://doi.org/10.1109/TCOMM.2025.3648983), **Yue Xiu**, Yang Zhao, Ran Yang, et al., *IEEE Transactions on Communications*, vol. 74, pp. 2968–2983, 2026. [![Citations: 67](https://img.shields.io/badge/Citations-67-ffc107?style=flat)](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15340980648752576834)
@@ -12,10 +12,16 @@
 1. `TMC` [Latency minimization for movable relay-aided D2D-MEC communication systems](https://doi.org/10.1109/TMC.2025.3593263), **Yue Xiu**, Yang Zhao, Ran Yang, et al., *IEEE Transactions on Mobile Computing*, vol. 25, pp. 533–549, 2026. [![Citations: 44](https://img.shields.io/badge/Citations-44-ffc107?style=flat)](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6601673477219155340,303412333237170967)
 1. `TCOM` [Delay minimization for movable antennas-enabled anti-jamming communications with mobile edge computing](https://doi.org/10.1109/TCOMM.2026.3675499), **Yue Xiu**, Yang Zhao, Kaihe Wang, et al., *IEEE Transactions on Communications*, vol. 74, pp. 6243–6258, 2026.
 1. `TVT` [Secure enhancement for RIS-aided AAV with ISAC: Robust design and resource allocation](https://doi.org/10.1109/TVT.2025.3623453), **Yue Xiu**, Wanting Lyu, Phee Lep Yeoh, et al., *IEEE Transactions on Vehicular Technology*, vol. 75, pp. 6776–6791, 2026. [![Citations: 38](https://img.shields.io/badge/Citations-38-ffc107?style=flat)](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15343482334668235194)
+1. `TWC` [Movable Antenna Empowered Covert Dual-Functional Radar-Communication](https://doi.org/10.1109/twc.2026.3760643), Ran Yang, Ning Wei, Zheng Dong, Lin Zhang, Wanting Lyu, **Yue Xiu**, Ahmad Bazzi, Chadi Assi, *IEEE Transactions on Wireless Communications*, 2026.
+1. `CL` [Robust Secure Beamforming for Movable Antenna Enhanced Integrated Sensing and Communications](https://doi.org/10.1109/lcomm.2026.3752986), Yuan Chen, Ning Wei, Ahmad Bazzi, Xiangyu Dong, Ran Yang, You Li, **Yue Xiu**, *IEEE Communications Letters*, 2026.
+1. `WCL` [Movable Antenna Enhanced Dual-Functional Radar-Communication: A Symbol-Level Precoding Approach](https://doi.org/10.1109/lwc.2026.3752476), Ran Yang, Ning Wei, Zheng Dong, Chadi Assi, You Li, Fei Xu, **Yue Xiu**, *IEEE Wireless Communications Letters*, 2026.
+1. `WCL` [Movable Antenna Enhanced MIMO Communications With Spatial Modulation](https://doi.org/10.1109/lwc.2026.3737973), Kaihe Wang, Ran Yang, Lipeng Zhu, Rongyan Xi, **Yue Xiu**, Zhongpei Zhang, *IEEE Wireless Communications Letters*, vol. 15, pp. 5795–5799, 2026.
+1. `WCL` [Flexible Cylindrical Array-Aided Secure Wireless Communications](https://doi.org/10.1109/lwc.2026.3723844), Xiangyu Dong, Ran Yang, Songjie Yang, Weidong Mei, Lipeng Zhu, **Yue Xiu**, Zhongpei Zhang, *IEEE Wireless Communications Letters*, vol. 15, pp. 5402–5406, 2026.
 1. `TCE` [A Multi-Stage Neuro-Symbolic Framework for Trustworthy Agentic Intelligence in ICE Systems](https://doi.org/10.1109/tce.2026.3676046), Jiaming Pei, Minxi Feng, **Yue Xiu**, Yonis Gulzar, Rayan Hamza Alsisi, Minghui Dai, *IEEE Transactions on Consumer Electronics*, vol. 72, no. 2, pp. 3996–4004, 2026.
 1. `TVT` [Robust Transceiver Design for RIS Enhanced Dual-Functional Radar-Communication With Movable Antenna](https://doi.org/10.1109/tvt.2026.3662466), Ran Yang, Zheng Dong, **Yue Xiu**, Guangyi Liu, Wanting Lyu, Xiangxin Meng, Yan Li, Ning Wei, *IEEE Transactions on Vehicular Technology*, vol. 75, no. 7, pp. 13860–13876, 2026.
 1. `WCL` [Crosstalk-Resilient Beamforming for Movable Antenna Enabled Integrated Sensing and Communication](https://doi.org/10.1109/lwc.2026.3653562), Zeyuan Zhang, **Yue Xiu**, Zheng Dong, Jiacheng Yin, Maurice J. Khabbaz, Chadi Assi, Ning Wei, *IEEE Wireless Communications Letters*, vol. 15, pp. 1395–1399, 2026.
 1. `CL` [Distortion-Aware Hybrid Beamforming for Integrated Sensing and Communication](https://doi.org/10.1109/lcomm.2025.3649126), Zeyuan Zhang, **Yue Xiu**, Phee Lep Yeoh, Guangyi Liu, Zixing Wu, Ning Wei, *IEEE Communications Letters*, vol. 30, pp. 682–686, 2026.
+1. `VTC-Fall` [Movable Antenna Enhanced Covert Dual-Functional Radar-Communication: Joint Beamforming and Antenna Position Optimization](https://doi.org/10.1109/vtc2026-fall68024.2026.11758262), Ran Yang, Zheng Dong, Lin Zhang, Wanting Lyu, **Yue Xiu**, Ning Wei, Ahmad Bazzi, Chadi Assi, *2026 IEEE 104th Vehicular Technology Conference (VTC2026-Fall)*, pp. 1–7, 2026.
 1. `ICCC` [A Physics-Guided Mixture of Experts Framework for Energy-Efficient Electromagnetic Interference Recognition in Global Navigation Satellite Systems](https://doi.org/10.1109/iccc70295.2026.11680192), Zhihan Zeng, Ning Wei, **Yue Xiu**, Guan Gui, Jiao Wu, Kaihe Wang, Zhongpei Zhang, *2026 IEEE/CIC International Conference on Communications in China (ICCC)*, pp. 760–765, 2026.
 1. `ICLR` [CLAUSE: Agentic Neuro-Symbolic Knowledge Graph Reasoning via Dynamic Learnable Context Engineering](https://proceedings.iclr.cc/paper_files/paper/2026/hash/8598c5d05e1d045919962e430b0bdf0d-Abstract-Conference.html), Yang Zhao, Chengxiao Dai, Wei Zhuo, **Yue Xiu**, Dusit Niyato, *International Conference on Learning Representations (ICLR)*, pp. 82680–82706, 2026.
 
@@ -39,7 +45,7 @@
 1. `EIT` [AI-based Downlink Channel Reconstruction for FDD Massive MIMO System With Uplink Channel Spatial Information](https://doi.org/10.1109/eit67313.2025.11231870), **Yue Xiu**, Wenqi Fan, Wenge Shi, Zirui Wen, Yang Wang, Yuang Fang, Ning Wei, *2025 4th International Conference on Electronic Information Technology (EIT)*, pp. 149–154, 2025.
 1. `ICC Workshops` [Joint Transceiver Design for RIS Enhanced Dual-Functional Radar-Communication with Movable Antenna](https://doi.org/10.1109/iccworkshops67674.2025.11162245), Ran Yang, Zheng Dong, Peng Cheng, **Yue Xiu**, Yan Li, Ning Wei, *2025 IEEE International Conference on Communications Workshops (ICC Workshops)*, pp. 62–67, 2025.
 1. `ICC` [Movable Antenna-Aided Federated Learning with Over-The-Air Aggregation: Joint Optimization of Positioning, Beamforming, and User Selection](https://doi.org/10.1109/icc52391.2025.11161172), Yang Zhao, **Yue Xiu**, Minrui Xu, Ning Wei, *ICC 2025 - IEEE International Conference on Communications*, pp. 2785–2790, 2025.
-{:start="14"}
+{:start="20"}
 
 </details>
 
@@ -56,6 +62,6 @@
 1. `TWC` [Reconfigurable Intelligent Surface-Aided Full-Duplex mmWave MIMO: Channel Estimation, Passive and Hybrid Beamforming](https://doi.org/10.1109/TWC.2023.3300719), Songjie Yang, Wanting Lyu, **Yunis Xanthos**, Zhongpei Zhang, Chadi Assi, Chau Yuen, *IEEE Transactions on Wireless Communications*, vol. 23, no. 4, pp. 2575–2590, 2024. [![Citations: 33](https://img.shields.io/badge/Citations-33-ffc107?style=flat)](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3179831727816553797)
 1. `ICCC` [Deep Learning for Movable Antenna Precoding in 2D MISO Communication System](https://doi.org/10.1109/iccc62609.2024.10942278), Chenfei Xie, **Yue Xiu**, Songjie Yang, Zhongpei Zhang, *2024 10th International Conference on Computer and Communications (ICCC)*, pp. 2500–2504, 2024.
 1. `ICCT` [Flexible Beamforming for Movable Antenna-Enabled Integrated Sensing and Communication](https://doi.org/10.1109/icct62411.2024.10946353), Wanting Lyu, Songjie Yang, **Yue Xiu**, Zhongpei Zhang, Chadi Assi, Chau Yuen, *2024 IEEE 24th International Conference on Communication Technology (ICCT)*, pp. 1315–1320, 2024. [![Citations: 44](https://img.shields.io/badge/Citations-44-ffc107?style=flat)](https://scholar.google.com/scholar?oi=bibs&hl=en&cites=559729652042829680)
-{:start="29"}
+{:start="35"}
 
 </details>
