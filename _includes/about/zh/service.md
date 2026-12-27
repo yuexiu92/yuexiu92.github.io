@@ -1,12 +1,17 @@
 ## 期刊编辑任职
 
 - [IEEE Transactions on Network and Service Management（TNSM）](https://www.comsoc.org/publications/journals/ieee-tnsm/ieee-transactions-network-and-service-management-editorial-board) **编委（Associate Editor）**。
+- [KSII Transactions on Internet and Information Systems（TIIS）](https://ksii.or.kr/publication) **编辑（Editor）**。
 - [Journal of Communications and Information Networks（JCIN）](https://www.jcin.com.cn/) **青年编委**，2026年6月受聘。
 - *Sensors* 专刊“Next-Generation Wireless Sensing for 5G-Advanced and 6G Networks: Challenges and Opportunities”**客座编辑**。
 
 <details class="certificate-photos">
-<summary>编辑聘书与服务证书（2张）</summary>
+<summary>编辑任职材料（3张）</summary>
 <div class="media-gallery media-gallery--certificates">
+  <figure class="media-card">
+    <a href="{{ '/images/rewards/ksii-editor-2026.jpg' | relative_url }}" aria-label="查看 KSII TIIS 编辑账号开通邮件截图"><img src="{{ '/images/rewards/ksii-editor-2026.jpg' | relative_url }}" alt="ScholarOne 通知修越已开通 KSII Transactions on Internet and Information Systems 编辑账号的邮件截图" width="1290" height="2234" loading="lazy" decoding="async"></a>
+    <figcaption><strong>KSII TIIS 编辑</strong>ScholarOne 编辑账号开通邮件 · 2026年12月26日</figcaption>
+  </figure>
   <figure class="media-card">
     <a href="{{ '/images/rewards/jcin-youth-editorial-board-certificate.png' | relative_url }}" aria-label="查看JCIN青年编委聘书大图"><img src="{{ '/images/rewards/jcin-youth-editorial-board-certificate.png' | relative_url }}" alt="修越于2026年6月获聘JCIN青年编委的聘书" width="1536" height="1024" loading="lazy" decoding="async"></a>
     <figcaption><strong>JCIN青年编委</strong>2026年6月受聘。</figcaption>

@@ -1,12 +1,17 @@
 ## Editorial Appointments
 
 - **Associate Editor**, [IEEE Transactions on Network and Service Management (TNSM)](https://www.comsoc.org/publications/journals/ieee-tnsm/ieee-transactions-network-and-service-management-editorial-board).
+- **Editor**, [KSII Transactions on Internet and Information Systems (TIIS)](https://ksii.or.kr/publication).
 - **Youth Editorial Board Member**, [Journal of Communications and Information Networks (JCIN)](https://www.jcin.com.cn/), appointed June 2026.
 - **Guest Editor**, *Sensors*, special issue “Next-Generation Wireless Sensing for 5G-Advanced and 6G Networks: Challenges and Opportunities”.
 
 <details class="certificate-photos">
-<summary>Editorial certificates (2)</summary>
+<summary>Editorial certificates and email (3)</summary>
 <div class="media-gallery media-gallery--certificates">
+  <figure class="media-card">
+    <a href="{{ '/images/rewards/ksii-editor-2026.jpg' | relative_url }}" aria-label="View the KSII TIIS editor account email"><img src="{{ '/images/rewards/ksii-editor-2026.jpg' | relative_url }}" alt="ScholarOne email confirming the creation of Yue Xiu’s editor account for KSII Transactions on Internet and Information Systems" width="1290" height="2234" loading="lazy" decoding="async"></a>
+    <figcaption><strong>KSII TIIS Editor</strong>ScholarOne account confirmation · December 26, 2026</figcaption>
+  </figure>
   <figure class="media-card">
     <a href="{{ '/images/rewards/jcin-youth-editorial-board-certificate.png' | relative_url }}" aria-label="View JCIN youth editorial board appointment certificate"><img src="{{ '/images/rewards/jcin-youth-editorial-board-certificate.png' | relative_url }}" alt="Certificate appointing Yue Xiu to the JCIN youth editorial board in June 2026" width="1536" height="1024" loading="lazy" decoding="async"></a>
     <figcaption><strong>JCIN Youth Editorial Board</strong>Certificate of appointment · June 2026.</figcaption>
